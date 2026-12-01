@@ -2,8 +2,23 @@ window.MATCHPOINT_DOWNLOAD_CONFIG = {
   owner: "waibelj-tum",
   repository: "matchpoint-download",
   productName: "Matchpoint",
-  latestRelease: "v0.3.0",
+  latestRelease: "v0.4.0",
   releases: [
+    {
+      version: "v0.4.0",
+      assets: {
+        windows: {
+          label: "Download for Windows",
+          fileName: "Matchpoint_0.4.0_x64_en-US.msi",
+          helper: "Windows x64 MSI installer",
+        },
+        macos: {
+          label: "Download for macOS (Universal)",
+          fileName: "Matchpoint_0.4.0_universal.dmg",
+          helper: "For Apple Silicon and Intel Macs",
+        },
+      },
+    },
     {
       version: "v0.3.0",
       assets: {
